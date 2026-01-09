@@ -1,0 +1,68 @@
+.tabs-wrapper {
+  font-family: sans-serif;
+  margin: 0 50px;
+  margin-top: 50px;
+}
+
+.tabs-bar {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabs-container {
+  display: flex;
+  overflow-x: auto;
+  flex: 1;
+}
+
+.tab {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  margin-right: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  background: #f9f9f9;
+}
+
+.tab.active {
+  background: white;
+  border-bottom: 2px solid blue;
+}
+
+.close {
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+.add-btn {
+  margin-left: 8px;
+}
+
+.ellipsis {
+  position: relative;
+  padding: 0 10px;
+  cursor: pointer;
+}
+
+.menu {
+  position: absolute;
+  right: 0;
+  top: 20px;
+  background: white;
+  border: 1px solid #ccc;
+  z-index: 10;
+}
+
+.menu-item {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  background: #eee;
+}
+
+.tab-content {
+  padding: 16px;
+}
